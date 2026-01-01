@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Aditi's Salon Store: Cart</title>
+        <link rel="stylesheet" href="style.css" />
+    </head>
+    <body>
+        <header>
+            <h1>Salon Store Supply - Checkout</h1>
+        </header>
+        <h1>Your Cart</h1>
+        <form onsubmit="return submitOrder()">
+            <label>Name: <input type="text" required></label><br/>
+            <label>Address: </Address>: <input type="text" required></label><br/>
+            <label>Product: 
+                <select>
+                    <option>Purple Nail Polish</option>
+                    <option>Rainbow sparkle fake nails</option>
+                    <option>Black french fake nails</option>
+                    <option>White french nail polish</option>
+                    <option>Hair cutting Supplies: A Scisor and a comb</option>
+                    <option>Red Hair Dye</option>
+                </select>
+                </label></br>
+            <label>Payment:
+                <select>
+                <option>Credit Card</option>
+                <option>Debit Card</option>
+                <option>Cash</option>
+               </select>
+               </label></br>
+               <button type="submit">Place Order</button>
+        </form>
+        <script>
+            function submitOrder() {
+                alert("Thank you! Your order is in cart.");
+                localStorage.removeItem("cart");
+                return true;
+            }
+        </script>
+    </body>
+</html>
